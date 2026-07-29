@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+    <!-- <script src="/portfolio.js"></script> -->
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img src="sblogo.avif" alt="image not found" />
+          <!-- <h2>Savita</h2> -->
+        </div>
+        <div class="menu-toggle" id="menu-toggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-img">
+          <img src="/image/savita-profile.png" alt="savita profile" />
+        </div>
+        <div class="hero-content">
+          <h1><span id="typing"></span></h1>
+          <h3>Aspiring Java Full Stack Developer</h3>
+          <p>
+            I am passionate about building responsive websites and learning
+            modern web technologies.
+          </p>
+          <a href="/image/sai resume (1).pdf" class="btn1">Download Resume</a>
+
+          <a href="#contact" class="btn2">Contact Me</a>
+        </div>
+      </div>
+    </section>
+    <section class="about reveal" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Hello! I'm <strong>Savita Bhoi</strong>, an aspiring Java Full
+              Stack Developer. I enjoy creating responsive websites using HTML,
+              CSS, and JavaScript. I am also learning Java, MySQL, JDBC, and
+              React to become a professional software developer.
+            </p>
+
+            <p>
+              I love solving problems, learning new technologies, and building
+              projects that improve my skills.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="skills" reveal id="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+          <div class="skill">
+            <h3>HTML</h3>
+            <div class="progress">
+              <div class="progress-bar html">90%</div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <h3>CSS</h3>
+            <div class="progress">
+              <div class="progress-bar css">80%</div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <h3>JAVA</h3>
+            <div class="progress">
+              <div class="progress-bar java">70%</div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <h3>SQL</h3>
+            <div class="progress">
+              <div class="progress-bar sql">70%</div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <h3>JAVA SCRIPT</h3>
+            <div class="progress">
+              <div class="progress-bar javascript">60%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="projects" reveal id="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-container">
+          <div class="project-card">
+            <h3>🏠 Dream House Architecture</h3>
+            <p>
+              A responsive architecture website developed using HTML, CSS,
+              JavaScript, and MySQL.
+            </p>
+            <a href="https://savita10042002.github.io/Dream-House/" class="btn"
+              >view Project</a
+            >
+          </div>
+
+          <div class="project-card">
+            <h3>🔐 Login & Registration Form</h3>
+
+            <p>
+              Modern Login & Register page with animation using HTML, CSS and
+              JavaScript.
+            </p>
+
+            <a href="https://savita10042002.github.io/login-form/" class="btn"
+              >view Project</a
+            >
+          </div>
+
+          <div class="project-card">
+            <h3>💼 Personal Portfolio</h3>
+            <p>
+              Responsive portfolio website to showcase my skills, projects, and
+              resume.
+            </p>
+            <a href="#" class="btn">view Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="resume" id="resume">
+      <div class="container">
+        <h2 class="section-title">Resume</h2>
+
+        <p>
+          Download my resume to know more about my education, technical skills,
+          certifications, and projects.
+        </p>
+
+        <a href="/image/sai resume (1).pdf" class="btn" download>
+          Download Resume
+        </a>
+      </div>
+    </section>
+    <section class="contact" reveal id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>Email:savitabhoi@gmail.com</p>
+            <p>Mobile:+91 8080839970</p>
+            <p>Location:Maharashtra,India</p>
+          </div>
+          <div class="contact-form">
+            <form
+              action="https://formsubmit.co/savitabhoi2002@gmail.com"
+              method="POST"
+            >
+              <input type="text" name="name" placeholder="Your Name" required />
+
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                required
+              ></textarea>
+
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <h3>Savita Bhoi</h3>
+        <p>Aspiring Java Full Stack Developer</p>
+
+        <div class="social-links">
+          <a href="https://github.com/savita10042002" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/savita-bhoi/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+
+          <a href="mailto:savitabhoi2002@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+
+        <p class="copyright">© 2026 Savita Bhoi | All Rights Reserved</p>
+      </div>
+      <button id="topBtn" title="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </footer>
+
+    <script src="/portfolio.js"></script>
+  </body>
+</html>
